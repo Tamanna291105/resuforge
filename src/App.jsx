@@ -27,7 +27,7 @@ function App() {
               const newTemplate=e.target.value;
               setTemplate(newTemplate);
             }}
-            className='rounded-md px-1 py-1.5 text-sm font-medium bg-slate-200 text-slate-900 hover:cursor-pointer'>
+            className='rounded-md px-0.5 py-1.5 text-sm font-medium bg-slate-200 text-slate-900 hover:cursor-pointer'>
               <option value="modern">Modern</option>  
               <option value="classic">Classic</option>  
               <option value="minimalist">Minimalist</option>  
