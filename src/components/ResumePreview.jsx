@@ -1,4 +1,5 @@
 import { forwardRef } from 'react';
+
 function ResumePreview(props, ref) {
   const data = props.data;
   const template = props.template;

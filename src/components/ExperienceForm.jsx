@@ -1,4 +1,5 @@
 import { Plus, Trash2 } from 'lucide-react';
+
 function createEmptyExperience() {
   return {
     id: `exp-${Date.now()}`,
