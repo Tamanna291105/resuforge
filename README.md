@@ -12,7 +12,7 @@ A resume builder built with React.js and Tailwind CSS. Fill in your details, wat
 - One-click PDF export using the browser print dialog 
 - Responsive layout: side by side on large screens, stacked on mobile
 
-**Live Demo:** https://your-site-name.netlify.app
+**Live Demo:** https://ornate-cat-88031b.netlify.app
 
 ## How It Works
 
